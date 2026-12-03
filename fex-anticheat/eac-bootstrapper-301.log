@@ -1,0 +1,28 @@
+[13:33:35:245] [Windows] [EAC Bootstrapper] [Info] Log file open, 2026-12-03 13:33:35Z.
+[13:33:35:250] [Windows] [EAC Bootstrapper] [Info] Loaded the following settings .json file: 'S:\steamapps\common\Goose Goose Duck\EasyAntiCheat\Settings.json'
+[13:33:35:250] [Windows] [EAC Bootstrapper] [Info] Provided settings:
+[13:33:35:250] [Windows] [EAC Bootstrapper] [Info]  - ProcessTitle: Goose Goose Duck.
+[13:33:35:250] [Windows] [EAC Bootstrapper] [Info]  - ExecutablePath: Goose Goose Duck.exe.
+[13:33:35:250] [Windows] [EAC Bootstrapper] [Info]  - ProductId: 75ae519171904d40b767b1547dd91c37.
+[13:33:35:250] [Windows] [EAC Bootstrapper] [Info]  - SandboxId: a85f25c87846431a8adbe9246701f32d.
+[13:33:35:250] [Windows] [EAC Bootstrapper] [Info]  - DeploymentId: d569cc9d3e0945e9b7e5bb508c3dbc73.
+[13:33:35:250] [Windows] [EAC Bootstrapper] [Info]  - RequestedSplashScreen: EasyAntiCheat/SplashScreen.png.
+[13:33:35:250] [Windows] [EAC Bootstrapper] [Info]  - WaitForGameProcessExit: true.
+[13:33:35:250] [Windows] [EAC Bootstrapper] [Info]  - HideGUI: false.
+[13:33:35:250] [Windows] [EAC Bootstrapper] [Info]  - HideBootstrapper: false.
+[13:33:35:252] [Windows] [EAC Bootstrapper] [Info] System locale: 'en_US'.
+[13:33:35:264] [Windows] [EAC Bootstrapper] [Info] Localization file loaded, using 'en_us'.
+[13:33:35:502] [Windows] [EAC Bootstrapper] [Info] Embedded resources successfully loaded.
+[13:33:35:533] [Windows] [EAC Bootstrapper] [Info] Will use the icon extracted from the game executable.
+[13:33:35:801] [Windows] [EAC Bootstrapper] [Info] System name: 'linux64'.
+[13:33:35:802] [Windows] [EAC Bootstrapper] [Info] Loader initializing with bootstrapper version 1.9.3, architecture: x86-64.
+[13:33:35:817] [Windows] [EAC Bootstrapper] [Info] Loader component initialized.
+[13:33:36:244] [Windows] [EAC Bootstrapper] [Info] [Connection] Connecting to URL: https://modules-cdn.eac-prod.on.epicgames.com/modules/75ae519171904d40b767b1547dd91c37/d569cc9d3e0945e9b7e5bb508c3dbc73/linux64
+[13:33:37:765] [Windows] [EAC Bootstrapper] [Info] [Connection] Connect result: No error (0) Response Code: 200 Destination IP: 3.170.152.71
+[13:33:37:823] [Windows] [EAC Bootstrapper] [Info] Starting Wine module mapping, Wine version: 11.0.
+[13:33:42:298] [Windows] [EAC Bootstrapper] [Info] Launcher finished with: 301, 'Easy Anti-Cheat successfully loaded in-game'.
+[13:33:42:299] [Windows] [EAC Bootstrapper] [Info] Successfully initialized the Easy Anti-Cheat module, waiting for game window to become visible.
+[13:33:42:303] [Windows] [EAC Bootstrapper] [Info] Unlocking the launch lock, allowing next game to launch to take place.
+[13:33:42:365] [Windows] [EAC Bootstrapper] [Info] Downloaded 9681573 bytes in 2002 ms (4722.61 KB/s).
+[13:33:42:377] [Windows] [EAC Bootstrapper] [Info] Waiting for game process to exit, will return exit code upon termination.
+
