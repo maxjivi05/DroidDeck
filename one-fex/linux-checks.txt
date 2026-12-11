@@ -1,0 +1,17 @@
+== r21 (live)
+x86_64-linux-gnu-check-vulkan rc=0 ms=1604
+{"device-info":{"device-name":"Turnip Adreno (TM) 722","device-type":1,"api-version":"1.4.370","driver-version":"0x6863063","driver-id":18,"driver-name":"turnip Mesa driver","driver-info":"Mesa 27.0.0-devel (git-5734e2284c)","vendor-id":"0x5143","device-id":"0
+{"test":{"index":0,"can-draw":true}}
+x86_64-linux-gnu-check-gl rc=0 ms=1471
+i386-linux-gnu-check-vulkan rc=134 ms=1363
+pacfix: A abort in FEX: libc.so.6+8dc7c libc.so.6+8dc68 libc.so.6+385fc libc.so.6+22720 libvkshim.so+10bf8 libvkshim.so+15ef0 libvulkan.so.1.4.341+36bbc libvulkan.so.1.4.341+4e8c8 libvulkan-host.so+1fa0ac libc.so.6+22f1c libc.so.6+2305c FEX+d05b0
+pacfix: A abort in timeout: libc.so.6+f42a8 libddnatv-hook.so+1f77c libddnatv-hook.so+162bc libddsession.so+2e8a0 libddnatv-hook.so+31a00 timeout+425164 timeout+1209cc timeout+152b08 timeout+1249e8 timeout+1248cc timeout+280184 timeout+1248b4 timeout+15a77c li
+
+== unified series
+x86_64-linux-gnu-check-vulkan rc=0 ms=2217
+{"device-info":{"device-name":"Turnip Adreno (TM) 722","device-type":1,"api-version":"1.4.370","driver-version":"0x6863063","driver-id":18,"driver-name":"turnip Mesa driver","driver-info":"Mesa 27.0.0-devel (git-5734e2284c)","vendor-id":"0x5143","device-id":"0
+{"test":{"index":0,"can-draw":true}}
+x86_64-linux-gnu-check-gl rc=0 ms=1800
+i386-linux-gnu-check-vulkan rc=134 ms=1552
+pacfix: A abort in FEX: libc.so.6+8dc7c libc.so.6+8dc68 libc.so.6+385fc libc.so.6+22720 libvkshim.so+10bf8 libvkshim.so+15ef0 libvulkan.so.1.4.341+36bbc libvulkan.so.1.4.341+4e8c8 libvulkan-host.so+1fa0ac libc.so.6+22f1c libc.so.6+2305c FEX+d0970
+pacfix: A abort in timeout: libc.so.6+f42a8 libddnatv-hook.so+1f77c libddnatv-hook.so+162bc libddsession.so+2e8a0 libddnatv-hook.so+31a00 timeout+425164 timeout+1209cc timeout+152b08 timeout+1249e8 timeout+1248cc timeout+280184 timeout+1248b4 timeout+15a77c li
